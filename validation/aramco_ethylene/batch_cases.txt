@@ -1,0 +1,82 @@
+# Each START JOB defines one case. Names are optional.
+# Without explicit units, TEMP is K, PRES is atm, and END TIME is ms.
+# MOL_CONC entries are relative mole amounts within each stream.
+START JOB DMM_T1000_P1
+    TEMP 1000 K
+    PRES 1 atm
+    END TIME 1000 ms
+    PHI 1
+    FUEL
+        MOL_NUM 1
+        MOL_NAME CH3OCH2OCH3
+        MOL_CONC 1
+    END
+    OXIDIZER
+        MOL_NUM 1
+        MOL_NAME O2
+        MOL_CONC 1
+        MOL_NUM 2
+        MOL_NAME N2
+        MOL_CONC 3.76
+    END
+END JOB
+
+START JOB DMM_T900_P10
+    TEMP 900 K
+    PRES 10 atm
+    END TIME 100 ms
+    PHI 1
+    FUEL
+        MOL_NUM 1
+        MOL_NAME CH3OCH2OCH3
+        MOL_CONC 1
+    END
+    OXIDIZER
+        MOL_NUM 1
+        MOL_NAME O2
+        MOL_CONC 1
+        MOL_NUM 2
+        MOL_NAME N2
+        MOL_CONC 3.76
+    END
+END JOB
+
+START JOB DMM_T900_P1
+    TEMP 900 K
+    PRES 1 atm
+    END TIME 100 ms
+    PHI 1
+    FUEL
+        MOL_NUM 1
+        MOL_NAME CH3OCH2OCH3
+        MOL_CONC 1
+    END
+    OXIDIZER
+        MOL_NUM 1
+        MOL_NAME O2
+        MOL_CONC 1
+        MOL_NUM 2
+        MOL_NAME N2
+        MOL_CONC 3.76
+    END
+END JOB
+
+START JOB DMM_T700_P10
+    TEMP 700 K
+    PRES 10 atm
+    END TIME 100 ms
+    PHI 1
+    FUEL
+        MOL_NUM 1
+        MOL_NAME CH3OCH2OCH3
+        MOL_CONC 1
+    END
+    OXIDIZER
+        MOL_NUM 1
+        MOL_NAME O2
+        MOL_CONC 1
+        MOL_NUM 2
+        MOL_NAME N2
+        MOL_CONC 3.76
+    END
+END JOB
